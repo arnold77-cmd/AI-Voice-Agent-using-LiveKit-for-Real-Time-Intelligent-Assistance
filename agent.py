@@ -3,7 +3,7 @@ from dotenv import load_dotenv
 from livekit import agents, rtc
 from livekit.agents import AgentServer, AgentSession, Agent, room_io
 from livekit.plugins import (
-    openai,
+    google,
     noise_cancellation,
 )
 
